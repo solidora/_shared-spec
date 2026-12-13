@@ -1,0 +1,28 @@
+name: Export random specs
+description: >-
+  Gives the paths of the random golden values at the commit this action is pinned to.
+  It writes nothing: the caller copies or reads the files where it wants.
+  Only repositories of the solidora organization may call it.
+
+outputs:
+  dir:
+    description: Absolute path of the random/ folder.
+    value: ${{ steps.export.outputs.dir }}
+  streams:
+    description: Absolute path of random/streams.json.
+    value: ${{ steps.export.outputs.streams }}
+
+runs:
+  using: composite
+  steps:
+    - id: export
+      shell: bash
+      run: |
+        set -euo pipefail
+        if [[ "$GITHUB_REPOSITORY" != solidora/* ]]; then
+          echo "::error::Only solidora repositories may use this action, not '$GITHUB_REPOSITORY'."
+          exit 1
+        fi
+        dir="$(cd "$GITHUB_ACTION_PATH/.." && pwd)"
+        echo "dir=$dir" >> "$GITHUB_OUTPUT"
+        echo "streams=$dir/streams.json" >> "$GITHUB_OUTPUT"
