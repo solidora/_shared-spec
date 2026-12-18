@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "provenance": "Generated with pyca/cryptography 51.0.1 (OpenSSL 4.1.1). Checked with pycryptodome 4.8.0, python-ecdsa 0.19.2, PyNaCl 1.6.2, and WebCrypto on Node 20.4 and 22, Deno 1.43, Bun 1.1.27.",
+  "algorithm": "HMAC",
+  "default": "SHA-256",
+  "generatedKeyBits": {
+    "SHA-256": 512,
+    "SHA-384": 1024,
+    "SHA-512": 1024
+  },
+  "cases": [
+    {
+      "source": "RFC 4231 test case 1",
+      "key": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+      "data": {
+        "text": "Hi There"
+      },
+      "hash": "SHA-256",
+      "code": "b0344c61d8db38535ca8afceaf0bf12b881dc200c9833da726e9376c2e32cff7"
+    },
+    {
+      "source": "RFC 4231 test case 2",
+      "key": "4a656665",
+      "data": {
+        "text": "what do ya want for nothing?"
+      },
+      "hash": "SHA-256",
+      "code": "5bdcc146bf60754e6a042426089575c75a003f089d2739839dec58b964ec3843"
+    },
+    {
+      "key": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "data": {
+        "text": ""
+      },
+      "hash": "SHA-256",
+      "code": "b613679a0814d9ec772f95d778c35fc5ff1697c493715653c6c712144292c5ad"
+    },
+    {
+      "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "data": {
+        "text": "dé 🎲"
+      },
+      "hash": "SHA-256",
+      "code": "c09407208b36ae7cfa1217d64d3c6d33c8ec8866e97d2500759bebcb525f38d6"
+    },
+    {
+      "source": "RFC 4231 test case 1",
+      "key": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+      "data": {
+        "text": "Hi There"
+      },
+      "hash": "SHA-384",
+      "code": "afd03944d84895626b0825f4ab46907f15f9dadbe4101ec682aa034c7cebc59cfaea9ea9076ede7f4af152e8b2fa9cb6"
+    },
+    {
+      "source": "RFC 4231 test case 2",
+      "key": "4a656665",
+      "data": {
+        "text": "what do ya want for nothing?"
+      },
+      "hash": "SHA-384",
+      "code": "af45d2e376484031617f78d2b58a6b1b9c7ef464f5a01b47e42ec3736322445e8e2240ca5e69e2c78b3239ecfab21649"
+    },
+    {
+      "key": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "data": {
+        "text": ""
+      },
+      "hash": "SHA-384",
+      "code": "6c1f2ee938fad2e24bd91298474382ca218c75db3d83e114b3d4367776d14d3551289e75e8209cd4b792302840234adc"
+    },
+    {
+      "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "data": {
+        "text": "dé 🎲"
+      },
+      "hash": "SHA-384",
+      "code": "c64f03c1da271d644f41261c8745ed7c0dc7c97f4201b3a153355a55c6a888f330e1aefbe6e18c8d1ae52b8c2f600e94"
+    },
+    {
+      "source": "RFC 4231 test case 1",
+      "key": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+      "data": {
+        "text": "Hi There"
+      },
+      "hash": "SHA-512",
+      "code": "87aa7cdea5ef619d4ff0b4241a1d6cb02379f4e2ce4ec2787ad0b30545e17cdedaa833b7d6b8a702038b274eaea3f4e4be9d914eeb61f1702e696c203a126854"
+    },
+    {
+      "source": "RFC 4231 test case 2",
+      "key": "4a656665",
+      "data": {
+        "text": "what do ya want for nothing?"
+      },
+      "hash": "SHA-512",
+      "code": "164b7a7bfcf819e2e395fbe73b56e0a387bd64222e831fd610270cd7ea2505549758bf75c05a994a6d034f65f8f0e6fdcaeab1a34d4a6b4b636e070a38bce737"
+    },
+    {
+      "key": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "data": {
+        "text": ""
+      },
+      "hash": "SHA-512",
+      "code": "b936cee86c9f87aa5d3c6f2e84cb5a4239a5fe50480a6ec66b70ab5b1f4ac6730c6c515421b327ec1d69402e53dfb49ad7381eb067b338fd7b0cb22247225d47"
+    },
+    {
+      "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "data": {
+        "text": "dé 🎲"
+      },
+      "hash": "SHA-512",
+      "code": "843d8e6b52e244c7c7ccacac897d7ac36bb99c63b14d20a3c74ee9cbde84bd397c4055f99dc0c2f4b4cc86f03170eade4ab8994c1e62e95b461b6769f5317efa"
+    }
+  ]
+}

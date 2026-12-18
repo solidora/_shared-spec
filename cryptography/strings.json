@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "provenance": "Generated with pyca/cryptography 51.0.1 (OpenSSL 4.1.1). Checked with pycryptodome 4.8.0, python-ecdsa 0.19.2, PyNaCl 1.6.2, and WebCrypto on Node 20.4 and 22, Deno 1.43, Bun 1.1.27.",
+  "encoding": "utf-8",
+  "normalization": "none",
+  "accepted": [
+    {
+      "text": "",
+      "utf8": ""
+    },
+    {
+      "text": "abc",
+      "utf8": "616263"
+    },
+    {
+      "text": "dé",
+      "utf8": "64c3a9"
+    },
+    {
+      "text": "dé",
+      "utf8": "6465cc81"
+    },
+    {
+      "text": "🎲",
+      "utf8": "f09f8eb2"
+    },
+    {
+      "text": "日本語",
+      "utf8": "e697a5e69cace8aa9e"
+    },
+    {
+      "text": "dé 🎲",
+      "utf8": "64c3a920f09f8eb2"
+    },
+    {
+      "text": "\u0000",
+      "utf8": "00"
+    },
+    {
+      "text": "￿",
+      "utf8": "efbfbf"
+    },
+    {
+      "text": "􏿿",
+      "utf8": "f48fbfbf"
+    }
+  ],
+  "rejected": [
+    {
+      "utf16": [
+        97,
+        55296,
+        98
+      ],
+      "reason": "lone high surrogate"
+    },
+    {
+      "utf16": [
+        97,
+        56320,
+        98
+      ],
+      "reason": "lone low surrogate"
+    },
+    {
+      "utf16": [
+        56832,
+        55356
+      ],
+      "reason": "surrogates in the wrong order"
+    },
+    {
+      "utf16": [
+        55356
+      ],
+      "reason": "high surrogate at the end"
+    }
+  ]
+}

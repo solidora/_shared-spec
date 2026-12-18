@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "provenance": "Generated with pyca/cryptography 51.0.1 (OpenSSL 4.1.1). Checked with pycryptodome 4.8.0, python-ecdsa 0.19.2, PyNaCl 1.6.2, and WebCrypto on Node 20.4 and 22, Deno 1.43, Bun 1.1.27.",
+  "default": "Ed25519",
+  "testKeyPairDerivation": {
+    "Ed25519": "seed = SHA-256(UTF-8 label)",
+    "ECDSA-P256": "scalar = (SHA-256(UTF-8 label) as big-endian integer) mod (n - 1) + 1"
+  },
+  "algorithms": {
+    "Ed25519": {
+      "publicKeyFormat": "raw, 32 bytes",
+      "privateKeyFormat": "PKCS#8 DER",
+      "signatureFormat": "64 bytes",
+      "jwkAlgAliases": [
+        "Ed25519",
+        "EdDSA"
+      ],
+      "jwkAlgExported": "Ed25519",
+      "testKeyPairs": [
+        {
+          "label": "solidora/cryptography test key Ed25519 #0",
+          "seed": "1b233913bfa36a1b702bc05f30ea8c408cd22e44718d22ad70d5b6b5306fe61d",
+          "pkcs8": "302e020100300506032b6570042204201b233913bfa36a1b702bc05f30ea8c408cd22e44718d22ad70d5b6b5306fe61d",
+          "publicKey": "8ef842f6d148e28e9bf77209cf2d0b0af00404f4374f9374ec52e2da09ed402d"
+        },
+        {
+          "label": "solidora/cryptography test key Ed25519 #1",
+          "seed": "7f7d3af316c9e7ed6e41675eff6a785f543f99d901c1b109e6a8a3aba38b9e7b",
+          "pkcs8": "302e020100300506032b6570042204207f7d3af316c9e7ed6e41675eff6a785f543f99d901c1b109e6a8a3aba38b9e7b",
+          "publicKey": "bade5851c196a9e5423a1866603f580eb2bf39a2b1bb43ffacd0401487b39430"
+        },
+        {
+          "label": "solidora/cryptography test key Ed25519 #2",
+          "seed": "4be2ae99614468c21d003cf61ee633671f387eae876d4a1f4fb7613483dce790",
+          "pkcs8": "302e020100300506032b6570042204204be2ae99614468c21d003cf61ee633671f387eae876d4a1f4fb7613483dce790",
+          "publicKey": "2db94f5885063d34794ce8b86b14237703175cfe4ee8fbd07fbfcae08a4aef5c"
+        }
+      ],
+      "cases": [
+        {
+          "source": "RFC 8032 7.1 TEST 1",
+          "key": {
+            "seed": "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+            "pkcs8": "302e020100300506032b6570042204209d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+            "publicKey": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a"
+          },
+          "data": {
+            "hex": ""
+          },
+          "signature": "e5564300c360ac729086e2cc806e828a84877f1eb8e5d974d873e065224901555fb8821590a33bacc61e39701cf9b46bd25bf5f0595bbe24655141438e7a100b"
+        },
+        {
+          "source": "RFC 8032 7.1 TEST 2",
+          "key": {
+            "seed": "4ccd089b28ff96da9db6c346ec114e0f5b8a319f35aba624da8cf6ed4fb8a6fb",
+            "pkcs8": "302e020100300506032b6570042204204ccd089b28ff96da9db6c346ec114e0f5b8a319f35aba624da8cf6ed4fb8a6fb",
+            "publicKey": "3d4017c3e843895a92b70aa74d1b7ebc9c982ccf2ec4968cc0cd55f12af4660c"
+          },
+          "data": {
+            "hex": "72"
+          },
+          "signature": "92a009a9f0d4cab8720e820b5f642540a2b27b5416503f8fb3762223ebdb69da085ac1e43e15996e458f3613d0f11d8c387b2eaeb4302aeeb00d291612bb0c00"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "text": ""
+          },
+          "signature": "e40c951118acb27ea480012d186948e1819529686fb120a5c362dd2571b1e71c046bfa427fb637c6bd3897ab0fbcc934cd851dde0d94d7021c456868731bcd02"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "text": "abc"
+          },
+          "signature": "5bcb7ea454cf2f99b06ac6b768023fc037d027c9b7a06b181509b7c22b0f4c0a1e1176ad24c7e06ea2f2881895f2f70fd2ac41ffc357cefa65eb01f611d14e09"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "text": "dé 🎲"
+          },
+          "signature": "d1d71c3b817a94699f4ec84c6353e685793595ae535891df08bd2df835314ceba0b00e2efbcb2830d5def68c0097d2e5f5fd0c06d3d2a576b0d5f34d27763d09"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+          },
+          "signature": "6e2db69183206e87a065ea3ee0a41bba7088624f9d0dbd7242123d35a515d3d13ef0085d4a3e0f4b6908a2b6f4b4e1ea956a2f3340abc780a81bb492f256a70f"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "text": ""
+          },
+          "signature": "629fa0495f683fb2d67153af9bbcca068ce8447fcfcfb7086be73098d205c9d9c5c25a868c9e410e7668f8ea6c7b063a419bd4e376086fa6cdc4675ae8460b0f"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "text": "abc"
+          },
+          "signature": "32b9b160329105fd00630abdbf6009701d211dbabc98910d676bf0cc16c6093b2494cb38b75613924805c486ddf54038fd675fc42bc38019efa2310877f6c600"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "text": "dé 🎲"
+          },
+          "signature": "d3ba814cfb254dd68d50d75217613aa7d9a2111d0ed8f77e6618c3c843962cd50bb031bc400784bb90ee5b07851f91b8c66b6d6c13407e79954ba3b76b60400e"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+          },
+          "signature": "d8fc32f24e04c7201be6a6af82cd0c713b65f57e70bb92d2320a8e9c2aa2acee8e959536e6d76a18090d3e5a3c07bb8db9e4e41bf733d102fe066ee408e0210a"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "text": ""
+          },
+          "signature": "f1ec15426dda56e334aff02d664332043da4192278fd5e5e037380c0ba83fd13653f156ea809620d91bef18fe0a7849b1ab1f298e234774a6984c5c75af21503"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "text": "abc"
+          },
+          "signature": "094d6e1107cc657249504fe39b049661c7a23ff1de189ac1ab3ca772a60795a2f3ae73350bc6e12790e8ca526cc3b34acc8573d20bf702049e63cd2013b6e903"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "text": "dé 🎲"
+          },
+          "signature": "c678c2f0ee5c01531fb87f6034dce723b30b5c403bd89e4c94da5cf397f9044710c8e70514fdf792452369f2f2f9da03bada2ea87c3a60e5259a1c1f63806407"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+          },
+          "signature": "13ddd4c2d7ef6819f94181cb8d1739d5fdb20769164a2fa99a6c9807ade07ffb50f71cefb08a403ace74980d4dc7ec9c7e29670fb9258dc3172e230501dc6f04"
+        }
+      ]
+    },
+    "ECDSA-P256": {
+      "hash": "SHA-256",
+      "nonce": "RFC 6979 (deterministic) in deterministic providers; random in system providers",
+      "sNormalization": "low-S: s <= n / 2, else s = n - s",
+      "publicKeyFormat": "raw uncompressed point, 65 bytes (0x04 || x || y)",
+      "privateKeyFormat": "PKCS#8 DER",
+      "signatureFormat": "64 bytes: r || s, big-endian (IEEE P1363), not DER",
+      "jwkAlgExported": "ES256",
+      "testKeyPairs": [
+        {
+          "label": "solidora/cryptography test key ECDSA-P256 #0",
+          "scalar": "ba8a342789ee8bb75b4965ba367db35e9cbfeae57cdadb7e64161c15e0285abf",
+          "pkcs8": "308187020100301306072a8648ce3d020106082a8648ce3d030107046d306b0201010420ba8a342789ee8bb75b4965ba367db35e9cbfeae57cdadb7e64161c15e0285abfa14403420004894ab633bcc6f8362732c08d6c74597e18377429c993ad815b3d3f875863e65e55097ecb6ba4642dcf4e2cdcb93005b1be6bd7480ac8df6a3d10ac5b06870418",
+          "publicKey": "04894ab633bcc6f8362732c08d6c74597e18377429c993ad815b3d3f875863e65e55097ecb6ba4642dcf4e2cdcb93005b1be6bd7480ac8df6a3d10ac5b06870418"
+        },
+        {
+          "label": "solidora/cryptography test key ECDSA-P256 #1",
+          "scalar": "d0f0aa7a67e20f4f3f196a9c21943c4e70f7a1e16ddfa2fe8e3acdf8e4fd490a",
+          "pkcs8": "308187020100301306072a8648ce3d020106082a8648ce3d030107046d306b0201010420d0f0aa7a67e20f4f3f196a9c21943c4e70f7a1e16ddfa2fe8e3acdf8e4fd490aa144034200047362eb89f013dd9d4585737650eefea367238cbf55ab00222e8ae83eaca226816b40185e43f1960678cd1a9b13abfcca748489afb986c683f2414df6680da1d6",
+          "publicKey": "047362eb89f013dd9d4585737650eefea367238cbf55ab00222e8ae83eaca226816b40185e43f1960678cd1a9b13abfcca748489afb986c683f2414df6680da1d6"
+        },
+        {
+          "label": "solidora/cryptography test key ECDSA-P256 #2",
+          "scalar": "0afd45056c52af64a7451f4b963607e0acd5ad846a5db1b84eaf59739c969206",
+          "pkcs8": "308187020100301306072a8648ce3d020106082a8648ce3d030107046d306b02010104200afd45056c52af64a7451f4b963607e0acd5ad846a5db1b84eaf59739c969206a144034200047c2546bbad72a362e9655c5756e0aff1677d806bb9b41c50e7f6875c2cce9507420df6be2560f7ae32989783ed37511e01169660c1ebf16ae64647b5fba71e61",
+          "publicKey": "047c2546bbad72a362e9655c5756e0aff1677d806bb9b41c50e7f6875c2cce9507420df6be2560f7ae32989783ed37511e01169660c1ebf16ae64647b5fba71e61"
+        }
+      ],
+      "cases": [
+        {
+          "source": "RFC 6979 A.2.5 P-256 SHA-256 \"sample\", s normalized to low-S",
+          "key": {
+            "scalar": "c9afa9d845ba75166b5c215767b1d6934e50c3db36e89b127b8a622b120f6721",
+            "pkcs8": "308187020100301306072a8648ce3d020106082a8648ce3d030107046d306b0201010420c9afa9d845ba75166b5c215767b1d6934e50c3db36e89b127b8a622b120f6721a1440342000460fed4ba255a9d31c961eb74c6356d68c049b8923b61fa6ce669622e60f29fb67903fe1008b8bc99a41ae9e95628bc64f2f1b20c2d7e9f5177a3c294d4462299",
+            "publicKey": "0460fed4ba255a9d31c961eb74c6356d68c049b8923b61fa6ce669622e60f29fb67903fe1008b8bc99a41ae9e95628bc64f2f1b20c2d7e9f5177a3c294d4462299"
+          },
+          "data": {
+            "text": "sample"
+          },
+          "signature": "efd48b2aacb6a8fd1140dd9cd45e81d69d2c877b56aaf991c34d0ea84eaf37160834e36ad29a83bf2bc9385e491d6099c8fdf9d1ed67aa7ea5f51f93782857a9"
+        },
+        {
+          "source": "RFC 6979 A.2.5 P-256 SHA-256 \"test\", s normalized to low-S",
+          "key": {
+            "scalar": "c9afa9d845ba75166b5c215767b1d6934e50c3db36e89b127b8a622b120f6721",
+            "pkcs8": "308187020100301306072a8648ce3d020106082a8648ce3d030107046d306b0201010420c9afa9d845ba75166b5c215767b1d6934e50c3db36e89b127b8a622b120f6721a1440342000460fed4ba255a9d31c961eb74c6356d68c049b8923b61fa6ce669622e60f29fb67903fe1008b8bc99a41ae9e95628bc64f2f1b20c2d7e9f5177a3c294d4462299",
+            "publicKey": "0460fed4ba255a9d31c961eb74c6356d68c049b8923b61fa6ce669622e60f29fb67903fe1008b8bc99a41ae9e95628bc64f2f1b20c2d7e9f5177a3c294d4462299"
+          },
+          "data": {
+            "text": "test"
+          },
+          "signature": "f1abb023518351cd71d881567b1ea663ed3efcf6c5132b354f28d3b0b7d38367019f4113742a2b14bd25926b49c649155f267e60d3814b4c0cc84250e46f0083"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "text": ""
+          },
+          "signature": "c2a7be6dde476e4e381385ba25f554dae9cc6087b1d7ef13b70357ffae62cd2634356e119d81b2ec8cab5d612255f86a98912d716e1b9da3c222904166ff8b88"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "text": "abc"
+          },
+          "signature": "f047bf37cf7f8f4afc6a502dda9e6cfb41ca843e1846671f86842504c6dd7f502dcd34db746e2819c0e888a9d684c471e72ae935cb0ff4b0228910619de825d2"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "text": "dé 🎲"
+          },
+          "signature": "fe7337c2ba6fb3a3f59014026cc25bce97db393cf069cfffce926c239e84b173264722b139933d5c4cdd01c53215b6a8efa67d6016f7f11c1ca80583cf23fbc9"
+        },
+        {
+          "testKeyPair": 0,
+          "data": {
+            "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+          },
+          "signature": "a9d3d1680745d65f9d4dbedf0bca054bcaeea417e67066e31b77c9b8d6406e4a3103ec55eb0cf95a4e7b69671b9fe9d2f0ab827a9a9e231620bf76285f4cad31"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "text": ""
+          },
+          "signature": "70f8adfc212558dba59f9fab7a5b2f59f7632369711c744a2fb525a1f091958c0d424826b439296cae683d6848044dc93018850514b9578d8e5fa41cbec16a05"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "text": "abc"
+          },
+          "signature": "0fa2a89fec3c9c682464637f18b354eded0b79b063032ac7d8a839dd76185f3e60e6186841bbaa36f05c1343af35a324c03cd2ee5c36600dcd018a0de0fcea17"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "text": "dé 🎲"
+          },
+          "signature": "e28e6d87f946f8fe21218b82b4e31cd019da2b5b278c8abb0d1b673b21a8750c71ac2ff4fef12cc3e5dab3c19e27cef23b80a8f525f507a868be2b918069dcfc"
+        },
+        {
+          "testKeyPair": 1,
+          "data": {
+            "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+          },
+          "signature": "ba46c26f3afd2e123f2ad3ec0f3e0263b98ad2563e0ff28353ca930643768f1a16a69abe16540da51d414770aab07cd23f12f82f0ae64b097616c2cc0555b835"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "text": ""
+          },
+          "signature": "d420284f73f7549d9290f021799326f03335cf0e01f2a1894851780417b2b5dc40159f54d1f193acf9ab153e9057d445adf974d5f89656851d892cc7c9364e3d"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "text": "abc"
+          },
+          "signature": "cd9e140c05244e13e5cb3e82ff3887f28c3941540a62a67ce88b936784e2c59079dfd081292f9c311e32eb5c42fa7b86cbd1e3f85e5c9027a955d7231f4b7fc4"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "text": "dé 🎲"
+          },
+          "signature": "5954bbec7e6829d7850c42a55d7a06e2026e936611ef443d3d481a9d7cc4bfda44ec77b98ec9eeb25953f623f0a7c5ae8f97dc8d7983e099fb2849a3bbeb2aed"
+        },
+        {
+          "testKeyPair": 2,
+          "data": {
+            "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+          },
+          "signature": "432b1fec33efbeae07c69ef715b678cf323d95dfc5eeb6dbfc5e6afe255c9fb95734d6ac9f8084680f315bcf4697067f0491543331509176c5f7605b22af4b9d"
+        }
+      ]
+    }
+  }
+}
